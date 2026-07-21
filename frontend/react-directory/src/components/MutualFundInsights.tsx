@@ -428,7 +428,13 @@ export const MutualFundInsights: React.FC = () => {
                       tickFormatter={(value: number) => `₹${value.toFixed(1)}`}
                     />
                     <Tooltip
-                      formatter={(value: number) => [`₹${value.toFixed(4)}`, 'NAV']}
+                      formatter={(value) => {
+                        const navValue =
+                          typeof value === 'number'
+                            ? value
+                            : Number.parseFloat(String(value ?? 0));
+                        return [`₹${navValue.toFixed(4)}`, 'NAV'];
+                      }}
                       contentStyle={{
                         border: '1px solid #cbd5e1',
                         borderRadius: '8px',
