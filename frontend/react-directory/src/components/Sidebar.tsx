@@ -4,6 +4,7 @@ import {
   TrendingUp,
   Newspaper, 
   PieChart,
+  Landmark,
   ChevronRight,
   Globe,
   Menu,
@@ -18,6 +19,7 @@ const marketNavItems = [
   { id: 'market-movers', icon: TrendingUp, label: 'Market Movers' },
   { id: 'news', icon: Newspaper, label: 'News & Insights' },
   { id: 'sector', icon: PieChart, label: 'Sector Analysis' },
+  { id: 'mutual-fund', icon: Landmark, label: 'Mutual Fund' },
 ];
 
 interface SidebarProps {

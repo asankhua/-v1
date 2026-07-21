@@ -7,6 +7,7 @@ import { MarketOverview } from './components/MarketOverview';
 import { MarketMovers } from './components/MarketMovers';
 import { NewsInsights } from './components/NewsInsights';
 import { SectorAnalysis } from './components/SectorAnalysis';
+import { MutualFundInsights } from './components/MutualFundInsights';
 import { SettingsPage } from './components/SettingsPage';
 
 const STORAGE_KEY = 'capitaleye_settings';
@@ -114,6 +115,8 @@ function App() {
         return <NewsInsights />;
       case 'sector':
         return <SectorAnalysis />;
+      case 'mutual-fund':
+        return <MutualFundInsights />;
       case 'settings':
         return <SettingsPage />;
       default:
